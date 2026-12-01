@@ -2,7 +2,7 @@
 
 NetControl is an experimental, local-first network conditioning tool. This repository contains a Rust CLI and TCP SOCKS5 proxy that can add delay, jitter, per-direction throughput limits, and stream-chunk discard for applications that explicitly connect through it.
 
-**This is an MVP, not a transparent per-application network controller.** It does not capture traffic from running applications, change system proxy settings, install a service, or alter firewall rules. The React screen is wired to the Tauri command bridge for profile selection, editing, process listing, and starting/stopping the local proxy. A macOS `.app` bundle was built and the window/process-list flow were checked on the development Mac.
+**This is an MVP, not a transparent per-application network controller.** It does not capture traffic from running applications, change system proxy settings, install a service, or alter firewall rules. The React screen is wired to the Tauri command bridge for profile selection, editing, process listing, and starting/stopping the local proxy. A macOS `.app` bundle was built and the window and process-list flow was checked on the development Mac.
 
 ## What works today
 
