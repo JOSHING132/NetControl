@@ -1,0 +1,16 @@
+listen = "127.0.0.1:1080"
+active_profile = "Direct"
+
+[[profiles]]
+name = "Direct"
+latency_ms = 0
+jitter_ms = 0
+loss_percent = 0
+max_bytes_per_second = 0
+
+[[profiles]]
+name = "Unstable call"
+latency_ms = 120
+jitter_ms = 40
+loss_percent = 2
+max_bytes_per_second = 256000
