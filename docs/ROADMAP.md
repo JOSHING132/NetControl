@@ -10,13 +10,13 @@
 
 ## Next
 
-- [ ] Add protocol integration tests using loopback echo servers.
+- [x] Add protocol integration tests using loopback echo servers.
 - [ ] Verify proxy start/stop from the desktop UI on an isolated port.
 - [ ] Verify DMG packaging on a host that supports `hdiutil`.
 - [ ] Add integration tests for desktop commands and proxy lifecycle.
 - [ ] Add safe app launch support with explicit proxy arguments and per-app compatibility notes.
 - [ ] Replace stream-chunk discard with a clear packet-loss unsupported state until packet-level providers exist.
-- [ ] Add connection counters and lifecycle monitoring.
+- [x] Add connection counters and lifecycle monitoring.
 
 ## Native per-application control
 
